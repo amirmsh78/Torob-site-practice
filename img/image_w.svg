@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Actions / Operations / image--search / 20 2</title>
+    <g id="Main" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Assets" transform="translate(-43, -20)">
+            <g id="Actions-/-Operations-/-image--search-/-20" transform="translate(43, 20)">
+                <rect id="Rectangle" x="0" y="0" width="20" height="20"></rect>
+                <g id="camera-copy" stroke-width="1" fill-rule="evenodd" transform="translate(0.8333, 2.5)">
+                    <path d="M8.33333333,15 L1.66666667,15 C0.746192084,15 0,14.2538079 0,13.3333333 L0,10.8333333 M0,6.66666667 L0,4.16666667 C0,3.24619208 0.746192084,2.5 1.66666667,2.5 L5,2.5 L6.66666667,0 L11.6666667,0 L13.3333333,2.5 L16.6666667,2.5 C17.5871412,2.5 18.3333333,3.24619208 18.3333333,4.16666667 L18.3333333,8.33333333" id="Shape" stroke="#FFFFFF" stroke-width="1.66666667" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <circle id="Oval-Copy" fill="#FFFFFF" cx="16.6666667" cy="13.125" r="1.66666667"></circle>
+                    <circle id="Oval-Copy" fill="#FFFFFF" cx="9.16666667" cy="8.33333333" r="3.33333333"></circle>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
